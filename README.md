@@ -39,7 +39,7 @@ Se o leitor precisa **adivinhar** o que algo faz, o nome está ruim.
 ### ✔ Solução
 Usar nomes que expliquem o propósito sem precisar de comentário.
 
-### 📌 Exemplos no projeto
+### 📌 Exemplo aplicado no projeto
 | Arquivo | Descrição                                |
 |---|------------------------------------------|
 | `ExemploNomesSignificativosAntes.java` | Código com variáveis e métodos vagos     |
@@ -59,7 +59,7 @@ Métodos longos geram confusão, tornam testes difíceis e violam o SRP.
 ### ✔ Solução
 Quebrar etapas em métodos menores com nomes claros, cada uma fazendo apenas *uma coisa*.
 
-### 📌 Exemplos no projeto
+### 📌 Exemplo aplicado no projeto
 | Arquivo | Descrição |
 |---|---|
 | `ExemploMetodosPequenosAntes.java` | Método longo com múltiplas tarefas |
@@ -79,7 +79,7 @@ Valores literais no código escondem significado e dificultam ajustes futuros.
 ### ✔ Solução
 Substituir literais por constantes nomeadas.
 
-### 📌 Exemplos no projeto
+### 📌 Exemplo aplicado no projeto
 | Arquivo | Descrição |
 |---|---|
 | `ExemploNumerosMagicosAntes.java` | Número solto no código (`120`) |
@@ -99,7 +99,7 @@ Assinaturas de métodos cheias de parâmetros são difíceis de ler, testar e ma
 ### ✔ Solução
 Criar uma classe que agrupe todos os parâmetros de intenção comum.
 
-### 📌 Exemplos no projeto
+### 📌 Exemplo aplicado no projeto
 | Arquivo | Descrição |
 |---|---|
 | `ExemploObjetoParametroAntes.java` | Método com lista extensa de parâmetros |
@@ -119,7 +119,7 @@ Código duplicado aumenta risco de erro e demanda manutenção em vários lugare
 ### ✔ Solução
 Extrair lógica comum para um método único reutilizável.
 
-### 📌 Exemplos no projeto
+### 📌 Exemplo aplicado no projeto
 | Arquivo | Descrição |
 |---|---|
 | `ExemploRemocaoDuplicidadeAntes.java` | Dois métodos com regra repetida |
@@ -140,7 +140,7 @@ Evitar aninhamento excessivo (`if` dentro de `if`) reduz complexidade e facilita
 Retornar cedo quando condição inválida for encontrada.  
 O fluxo principal fica limpo e direto.
 
-### 📌 Exemplos no projeto
+### 📂 Exemplo aplicado no projeto
 | Arquivo | Descrição |
 |---|---|
 | `ExemploRetornoAntecipadoAntes.java` | Aninhamento profundo usando múltiplos `if` |
@@ -153,7 +153,7 @@ O fluxo principal fica limpo e direto.
 
 # 🧩 Design Patterns
 
-Este projeto reúne exemplos práticos de **Design Patterns**, com foco em código limpo, flexível e fácil de aplicar no dia a dia.  
+Este módulo reúne exemplos práticos de **Design Patterns**, com foco em código limpo, flexível e fácil de aplicar no dia a dia.  
 Uma referência rápida para consulta, aprendizado e experimentação. 🚀
 
 ---
