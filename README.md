@@ -1,3 +1,156 @@
+# 🧼 Clean Code
+
+Este módulo reúne exemplos práticos baseados nos princípios do livro **Clean Code (Robert C. Martin)**, com implementações `Antes → Depois` para demonstrar problemas comuns e como resolvê-los de forma limpa, clara e sustentável.
+
+O objetivo é proporcionar um laboratório de refatoração, onde cada tópico contém um exemplo com foco em:
+
+✔ Legibilidade  
+✔ Clareza de intenção  
+✔ Baixa complexidade  
+✔ Facilidade de manutenção
+
+---
+
+## 📁 Estrutura
+
+| Tópico | O que é tratado? |
+|---|---|
+| `nomes_significativos` | Nomear melhor variáveis, funções e classes |
+| `metodos_pequenos` | Redução de responsabilidade e refino de tamanho de métodos |
+| `numeros_magicos` | Eliminar literais soltos substituindo por constantes significativas |
+| `objeto_parametro` | Reduzir número de parâmetros criando objeto único de intenção |
+| `remocao_duplicidade` | DRY (Don't Repeat Yourself) – evitar lógica repetida |
+| `retorno_antecipado` | Early Return – reduzir if aninhado e complexidade |
+
+Cada diretório contém uma versão **Antes** e outra **Depois**, com refatoração aplicada.
+
+---
+
+## 1️⃣ Nomes Significativos
+
+Variáveis, métodos e classes devem comunicar sua intenção.  
+Se o leitor precisa **adivinhar** o que algo faz, o nome está ruim.
+
+### 🔥 Problema abordado
+- Código pouco expressivo
+- Necessidade de comentários para entender
+- Ambiguidade e falta de contexto
+
+### ✔ Solução
+Usar nomes que expliquem o propósito sem precisar de comentário.
+
+### 📌 Exemplos no projeto
+| Arquivo | Descrição                                |
+|---|------------------------------------------|
+| `ExemploNomesSignificativosAntes.java` | Código com variáveis e métodos vagos     |
+| `ExemploNomesSignificativosDepois.java` | Refatoração com nomes claros e objetivos |
+
+---
+
+## 2️⃣ Métodos Pequenos
+
+Métodos longos geram confusão, tornam testes difíceis e violam o SRP.
+
+### 🔥 Problema abordado
+- Métodos grandes com múltiplas responsabilidades
+- Dificuldade de leitura e manutenção
+- Complexidade escondida
+
+### ✔ Solução
+Quebrar etapas em métodos menores com nomes claros, cada uma fazendo apenas *uma coisa*.
+
+### 📌 Exemplos no projeto
+| Arquivo | Descrição |
+|---|---|
+| `ExemploMetodosPequenosAntes.java` | Método longo com múltiplas tarefas |
+| `ExemploMetodosPequenosDepois.java` | Mesma lógica dividida em blocos menores e reutilizáveis |
+
+---
+
+## 3️⃣ Números Mágicos
+
+Valores literais no código escondem significado e dificultam ajustes futuros.
+
+### 🔥 Problema abordado
+- Literais espalhados pelo código
+- Dificuldade de manutenção
+- Falta de clareza sem comentários
+
+### ✔ Solução
+Substituir literais por constantes nomeadas.
+
+### 📌 Exemplos no projeto
+| Arquivo | Descrição |
+|---|---|
+| `ExemploNumerosMagicosAntes.java` | Número solto no código (`120`) |
+| `ExemploNumerosMagicosDepois.java` | Constante `LIMITE_VELOCIDADE` torna intenção explícita |
+
+---
+
+## 4️⃣ Objeto Parâmetro (Parameter Object)
+
+Assinaturas de métodos cheias de parâmetros são difíceis de ler, testar e manter.
+
+### 🔥 Problema abordado
+- Muitos argumentos no método
+- Ordem difícil de lembrar
+- Complexidade de uso
+
+### ✔ Solução
+Criar uma classe que agrupe todos os parâmetros de intenção comum.
+
+### 📌 Exemplos no projeto
+| Arquivo | Descrição |
+|---|---|
+| `ExemploObjetoParametroAntes.java` | Método com lista extensa de parâmetros |
+| `ExemploObjetoParametroDepois.java` | Refatoração com `ConfiguracaoRelatorio` como objeto único |
+
+---
+
+## 5️⃣ Remoção de Duplicidade (DRY)
+
+Código duplicado aumenta risco de erro e demanda manutenção em vários lugares.
+
+### 🔥 Problema abordado
+- Mesma regra repetida em diferentes métodos
+- Alterar lógica exige mutações múltiplas
+- Dificuldade de evolução do código
+
+### ✔ Solução
+Extrair lógica comum para um método único reutilizável.
+
+### 📌 Exemplos no projeto
+| Arquivo | Descrição |
+|---|---|
+| `ExemploRemocaoDuplicidadeAntes.java` | Dois métodos com regra repetida |
+| `ExemploRemocaoDuplicidadeDepois.java` | Extração de método comum `pedidoTemDireitoAFreteGratis()` |
+
+---
+
+## 6️⃣ Retorno Antecipado (Early Return)
+
+Evitar aninhamento excessivo (`if` dentro de `if`) reduz complexidade e facilita leitura.
+
+### 🔥 Problema abordado
+- Código em forma de pirâmide
+- Muitas condições aninhadas
+- Necessidade constante de rolar tela para entender fluxo
+
+### ✔ Solução
+Retornar cedo quando condição inválida for encontrada.  
+O fluxo principal fica limpo e direto.
+
+### 📌 Exemplos no projeto
+| Arquivo | Descrição |
+|---|---|
+| `ExemploRetornoAntecipadoAntes.java` | Aninhamento profundo usando múltiplos `if` |
+| `ExemploRetornoAntecipadoDepois.java` | Uso de validações diretas com return imediato |
+
+---
+
+🚀 *O código limpo é aquele que você entende sem esforço.*
+
+
 # 🧩 Design Patterns
 
 Este projeto reúne exemplos práticos de **Design Patterns**, com foco em código limpo, flexível e fácil de aplicar no dia a dia.  
