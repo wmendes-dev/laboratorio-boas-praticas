@@ -1,6 +1,9 @@
 package com.wmendesdev.laboratorioboaspraticas.cleancode.metodos_pequenos;
 
+import lombok.Data;
+
 import java.math.BigDecimal;
+import java.util.List;
 
 public class ExemploMetodosPequenosDepois {
 
@@ -29,6 +32,12 @@ public class ExemploMetodosPequenosDepois {
 
     private void salvarPedido(Pedido pedido) {
         System.out.println("Salvando pedido no banco... " + pedido);
+    }
+
+    @Data
+    public class Pedido {
+        private List<BigDecimal> itens;
+        private BigDecimal total;
     }
 
 }
