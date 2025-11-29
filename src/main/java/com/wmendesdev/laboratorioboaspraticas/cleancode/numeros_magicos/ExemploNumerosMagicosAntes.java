@@ -9,7 +9,7 @@ public class ExemploNumerosMagicosAntes {
     }
 
     public void aplicarMulta() {
-        // ação de multa
+        // lógica de aplicação da multa
     }
 
 }
